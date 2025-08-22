@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f7f9fc;
+  color: #333;
+  line-height: 1.6;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  transition: background 0.5s ease-in-out;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffd700;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+#cta-btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  background-color: #ffd700;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+#cta-btn:hover {
+  transform: scale(1.05);
+}
+
+.features, .about, .contact {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.features h2, .about h2, .contact h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.feature-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  min-width: 150px;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+}
+
+.contact input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  margin-right: 10px;
+}
+
+#subscribe-btn {
+  padding: 10px 20px;
+  background-color: #2575fc;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#subscribe-btn:hover {
+  background-color: #1a4fc1;
+}
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Smooth transitions for buttons and elements */
+button,
+.nav-links li a,
+.box {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hero content fade-in animation */
+.hero-content {
+  animation: fadeInUp 1s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hover effects for interactivity */
+#cta-btn:hover,
+#subscribe-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.box:hover {
+  transform: translateY(-10px);
+  background-color: #f0f8ff;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  background-color: #fefefe;
+  color: #222;
+  line-height: 1.7;
+}
+
+/* CTA button enhancements */
+#cta-btn {
+  background: linear-gradient(to right, #ffb347, #ffcc33);
+  font-weight: 600;
+  color: #000;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  border: none;
+}
+
+#cta-btn:hover {
+  background: linear-gradient(to right, #ffcc33, #ffb347);
+}
+
+/* Clean, high contrast text for better readability */
+h1, h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+p {
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
